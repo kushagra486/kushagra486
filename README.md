@@ -26,10 +26,17 @@ I build LLM, agent and retrieval applications and ship them as web products. B.T
 | **Bharat AI Office** | Orchestrator plus 10 specialist AI agents with a live 3D view | [Live](https://bharat-ai-office-frontend.vercel.app) · [Code](https://github.com/kushagra486/BharatAi-office) |
 | **Nyay Bharat** | Legal research across old and new Indian criminal codes | [Live](https://nyaya-agent-git-main-kushagra486s-projects.vercel.app) · [Code](https://github.com/kushagra486/nyaya-agent) |
 | **NØVA** | Privacy-aware routing to the minimum model each task needs | [Live](https://nova-eight-liard.vercel.app) · [Code](https://github.com/kushagra486/Nova) |
-| **Sudha Vatika** | Venue website, staff dashboard and Android apps | [Live](https://kushagra486.github.io/Sudha-Vatika-/) · [Code](https://github.com/kushagra486/Sudha-Vatika-) |
+| **Sudha Vatika Business Suite** | Hotel and banquet website, staff dashboard, Android apps and automation | [Website](https://kushagra486.github.io/Sudha-Vatika-/) · [Dashboard (staff sign-in)](https://sudha-vatika.vercel.app) · [Code](https://github.com/kushagra486/Sudha-Vatika-) |
+| **NØVA ZenFone Edition** | Android desk companion and StandBy display | [APK](https://github.com/kushagra486/andorid-ai-Standby-/releases/latest) · [Code](https://github.com/kushagra486/andorid-ai-Standby-) |
 | **ResumeAI** | Resume builder with GitHub import and JD matcher | [Live](https://kushagra486.github.io/resumeai/) · [Code](https://github.com/kushagra486/resumeai) |
 | **Bharat AI Nexus** | Local-first assistant: Ollama, Groq, pgvector, tool permissions | [Code](https://github.com/kushagra486/SWYNEX-Intelligent-Feature) |
 | **Janseva AI** | Civic platform with officer-approved AI routing | [Code](https://github.com/kushagra486/Janseva-Ai) |
+
+## Live apps and downloads
+
+- **Sudha Vatika:** [Website](https://kushagra486.github.io/Sudha-Vatika-/) · [Booking enquiry](https://kushagra486.github.io/Sudha-Vatika-/enquiry.html) · [Website app APK](https://kushagra486.github.io/Sudha-Vatika-/downloads/apps/Sudha-Vatika-Website.apk) · [Dashboard app APK, staff sign-in](https://kushagra486.github.io/Sudha-Vatika-/downloads/apps/Sudha-Vatika-Dashboard.apk)
+- **NØVA:** [Web app](https://nova-eight-liard.vercel.app) · [Android APK](https://github.com/kushagra486/andorid-ai-Standby-/releases/latest)
+- **More:** [J.A.R.V.I.S.](https://jarvis-three-sigma.vercel.app) · [Bharat AI Assistant](https://bharat-ai-v1.vercel.app) · [Expiry Dashboard](https://kushagra486.github.io/Bharat-Inventory/) · [Certificate Portal](https://kushagra486.github.io/data-detective-Reimagine/)
 
 ## SDK graph
 
@@ -40,6 +47,8 @@ I build LLM, agent and retrieval applications and ship them as web products. B.T
 <sub>Built from repository code and dependency files, snapshot of 28 Nov 2026.</sub>
 
 ## How it works
+
+<img src="assets/flow-sudha.svg" alt="Sudha Vatika business suite flowchart" width="100%" />
 
 <img src="assets/flow-office.svg" alt="Bharat AI Office orchestration flowchart" width="100%" />
 
